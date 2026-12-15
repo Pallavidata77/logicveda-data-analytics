@@ -81,7 +81,7 @@ Calculate all client specific metrics as specified in SaurashtraGinBRDv1.0.pdf (
 
 Schema & Column Checks (pandera)
  Run automated checks at each pipeline execution step to ensure correct data types,
-required / nonnull fields, valid date range, nonnegative quantity/rate/amount,
+required / non_null fields, valid date range, nonnegative quantity/rate/amount,
 valid moisture/deduction format, etc.
  Quarantine / detect duplicates and test rows and label them appropriately
  Ensure total_input_rows = clean_loaded_rows + quarantined_rows for all files
