@@ -34,7 +34,7 @@ We will log where we obtained them and on what day (and if there were any days t
 
 ## Planned Cleaning & Standardization Steps:
 
-Standardise mixed date formats e.g., ‘1-Jan26’, ‘2026-01-21’ to one ISO date format e.g., YY-MM-DD.
+Standardise mixed date formats e.g., ‘1-Jan26’, ‘2026-01-21’ to one ISO date format e.g., YYYY-MM-DD.
 
 
 Convert Mixed Quantity Units - Kg / Man (1Man = 20kg) to uniform weight & rate basis
@@ -53,13 +53,13 @@ Parquet file queries with DuckDB - separate out raw / quarantined record vs clea
 
 ## 3. Planned Tables
 
-# Raw & Quarantine Layer (stored locally outside Git; zero PII in logs or outputs):
+ Raw & Quarantine Layer (stored locally outside Git; zero PII in logs or outputs):
 
 Data Source Names
  Raw_kapas_purchases – 100% of raw data rows without modification including source file name & load time stamp.
  Raw_apmc_prices – Daily rajkot apmc prices & arrivals without modification including source metadata & ‘missingday’ audit logs 
  Quarantined_records - Data rows quarantined for various reasons during data validation including duplicates, tests, bad data formats / numbers, etc., along w/reason codes & recons
-CleanWarehouseLayer (Built as duckdb over parquet files using documented sql)
+Clean Warehouse Layer (Built as DuckDB over parquet files using documented sql)
 
 Calendar dimensions (day/week/month/season)
 Standardized kapas variety/grade lookup table
