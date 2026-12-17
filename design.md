@@ -90,3 +90,12 @@ Market Data & Privacy Checks
  Record Agmarknet/APMC trading day where data was missing from source file without manual editing of sources
  Verify no personal data (e.g., PARTY_NAME, MOBILE or anything else considered “PII”) appears anywhere including code/logs/output/Git repo
 Decision Log (decision_log.md): Maintain an explicit log documenting all interim assumptions and proposed mappings—including Gondal vs. Rajkot APMC routing, 1% separate broker commission, "High" = 12% flagged moisture, "1%" weight deduction, Kapas Kharidi/Purchase inclusion (excluding sales), calendar-day payment delay calculation, quarantined pending records, and proposed variety/grade mappings for client confirmation.
+
+## Work Division
+
+| Area | Owner |
+|---|---|
+| Loading | Pranita |
+| Validation | Pranita |
+| Market Data | Pallavi |
+| Dashboard | Iddrisu |
